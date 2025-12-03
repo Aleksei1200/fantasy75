@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Fantasy Realm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Музыка -->
+<button id="musicToggle" class="music-btn">
+  🎵
+</button>
+
+<audio id="bgMusic" loop>
+  <source src="audio/track.mp3" type="audio/mpeg">
+  Ваш браузер не поддерживает аудио.
+</audio>
+
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Добро пожаловать в Темное Королевство</h1>
+    <p>Погрузись в мрак, магию и эпические истории.</p>
+
+    <div class="time-toggle">
+      <button data-time="morning" class="time-btn">Утро</button>
+      <button data-time="day" class="time-btn">День</button>
+      <button data-time="evening" class="time-btn">Вечер</button>
+      <button data-time="night" class="time-btn">Ночь</button>
+    </div>
+    <div class="mood-toggle">
+      <button data-mood="calm" class="mood-btn">Умиротворённый</button>
+      <button data-mood="energetic" class="mood-btn">Энергичный</button>
+      <button data-mood="mysterious" class="mood-btn">Загадочный</button>
+    </div>
+
+
+    <div class="hero-actions">
+      <a href="#lore" class="btn-glow">Узнать больше</a>
+      <a href="#gallery" class="btn-outline">Галерея</a>
+    </div>
+  </div>
+  <div class="hero-bg"></div>
+</section>
+
+<!-- Lore Section -->
+ <div class="fireflies">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<section id="lore" class="content-section">
+  <h2>Легенда</h2>
+  <p>В древние времена существовало Королевство Теней — место, где магия дышит в каждом камне, а леса шепчут свои тайны. Никто не знает, кто создал это место: одни говорят, что это дело богов, другие — магов из других измерений.
+
+Королевство живёт по своим законам: день сменяется ночью, а каждый миг приносит новое настроение миру.
+
+Утро — Лес пробуждается: лёгкие туманы стелются по тропам, солнечные лучи играют на листьях. Здесь ты впервые встречаешь магических существ, готовых помочь или испытать.
+
+День — Королевство оживает: рыцари патрулируют замки, торговцы зовут путников. Герой чувствует энергию и силу мира.
+
+Вечер — Тени удлиняются, огни факелов и магические свечи начинают мерцать. Тайны прошлого становятся понятны, старые мудрецы дают подсказки.
+
+Ночь — Небо затягивается звёздами, магия достигает своего пика. Самые загадочные события раскрывают секреты артефактов, скрытых в глубинах королевства.
+
+Но есть миссия для тебя:
+Один из древнейших артефактов Королевства Теней был утерян. Легенда гласит, что тот, кто найдёт этот артефакт, получит золотую награду и заслужит уважение магических существ.</p>
+<div class="legend-cta">
+  <button id="enterWorld" class="btn-glow">Найди его</button>
+</div>
+</section>
+
+<div id="otherWorldModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>Добро пожаловать</h2>
+    <p>Найди потерянный артефакт, чтобы получить золото!</p>
+    <div class="chests">
+      <div class="chest" data-has-artifact="false"></div>
+      <div class="chest" data-has-artifact="false"></div>
+      <div class="chest" data-has-artifact="true"></div>
+      <div class="chest" data-has-artifact="false"></div>
+    </div>
+    <p id="result"></p>
+    <button id="restartGame" class="btn-glow">Попробовать снова</button>
+    <button id="closeModal" class="btn-outline">Закрыть</button>
+  </div>
+</div>
+
+
+<!-- Gallery -->
+<section id="gallery" class="gallery-section">
+  <h2>Галерея</h2>
+  <div class="gallery-grid">
+    <div class="card"><img src="images/1.jpg" alt="Артефакт 1"></div>
+    <div class="card"><img src="images/2.jpg" alt="Артефакт 2"></div>
+    <div class="card"><img src="images/3.jpg" alt="Артефакт 3"></div>
+    <div class="card"><img src="images/4.jpg" alt="Артефакт 4"></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>© 2025 Dark Fantasy Realm</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
